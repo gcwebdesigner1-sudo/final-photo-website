@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After Hours — Jake Jones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, handmade, personal — a portfolio you'd hand a teacher.
+   IDEA: a sketchbook cover on textured paper; three objects open three rooms.
+   PICTURE: hand-drawn frame, notebook and film frame as the menu.
+   COLOUR and TYPE: grey paper, near-black ink, nothing else; Caveat script + Archivo text.
+   LAYOUT: home = title + 3 icons; each section is its own view with a back link. */
+:root{color-scheme:light dark;--bg:light-dark(#e9e8e4,#1a1a19);--ink:light-dark(#151515,#ecebe6);--mute:light-dark(#5b5a56,#a3a19b);--line:light-dark(#c9c7c1,#3a3937);--card:light-dark(#f6f5f2,#242422)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='5' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.script{font-family:Caveat,cursive;font-weight:700;line-height:1}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.sample{font-size:13px;color:var(--mute);font-style:italic}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.view{display:none}.view.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- HOME -->
+<style>
+#home{position:relative;color:#f4f1ea;background:#0c0b0a;overflow:hidden;isolation:isolate}
+#home .bg{position:absolute;inset:-4%;background:url(final3.jpg) center 45%/cover;filter:saturate(1.1) brightness(.55);animation:drift 30s ease-in-out infinite alternate;z-index:-2}
+#home::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 38%,rgba(12,11,10,.15),rgba(12,11,10,.85) 75%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23g)'/%3E%3C/svg%3E")}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.08) translate(-1.5%,1%)}}
+#home .wrap{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-block:40px}
+.title{text-align:center;margin-bottom:clamp(40px,8vh,80px)}
+.title h1{font-size:clamp(72px,12vw,150px);margin:0;font-weight:700;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.title p{font-size:clamp(30px,4vw,44px);margin:4px 0 0;opacity:.9}
+.title .cls{font:600 14px Archivo,sans-serif;opacity:.7;margin-top:14px}
+.stamp{position:absolute;right:max(4vw,16px);bottom:22px;font:600 clamp(16px,2vw,22px)/1 "Courier New",monospace;color:#ff6a2b;text-shadow:0 0 8px rgba(255,90,30,.7);letter-spacing:.06em}
+.menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:end}
+.menu a{display:flex;flex-direction:column;align-items:center;text-decoration:none;gap:12px;padding:10px;border-radius:6px;color:#f4f1ea}
+.menu svg{width:min(180px,78%);height:auto;filter:drop-shadow(0 16px 24px rgba(0,0,0,.6));transition:transform .3s ease}
+.menu a:hover svg{transform:translateY(-8px) rotate(-2deg)}
+.menu a:nth-child(3):hover svg{transform:translateY(-8px) rotate(2deg)}
+.menu span{font-size:clamp(34px,4vw,46px)}
+#home :focus-visible{outline-color:#f4f1ea}
+@media(max-width:600px){.menu{grid-template-columns:1fr;gap:28px}.menu svg{width:140px}}
+</style>
+<section class="view on" id="home"><div class="bg" aria-hidden="true"></div><div class="wrap band">
+  <div class="title">
+    <h1 class="script">After Hours</h1>
+    <p class="script">by Jake Jones</p>
+    <div class="cls">Photography · Final project</div>
+  </div>
+  <nav class="menu" aria-label="Sections">
+    <a href="#gallery">
+      <svg viewBox="0 0 160 190" aria-hidden="true"><defs><clipPath id="cg"><rect x="34" y="34" width="92" height="122"/></clipPath></defs><rect x="6" y="6" width="148" height="178" fill="#1d1b19"/><rect x="14" y="14" width="132" height="162" fill="none" stroke="#5a5048" stroke-width="3"/><g fill="none" stroke="#4a423b" stroke-width="2"><path d="M20 10q10 8 20 0t20 0 20 0 20 0 20 0 20 0"/><path d="M20 180q10-8 20 0t20 0 20 0 20 0 20 0 20 0"/><path d="M10 24q8 10 0 20t0 20 0 20 0 20 0 20 0 20 0 20"/><path d="M150 24q-8 10 0 20t0 20 0 20 0 20 0 20 0 20 0 20"/></g><rect x="28" y="28" width="104" height="134" fill="#2b2724"/><image href="final1.jpg" x="34" y="34" width="92" height="122" preserveAspectRatio="xMidYMid slice" clip-path="url(#cg)"/></svg>
+      <span class="script">gallery</span>
+    </a>
+    <a href="#notebook">
+      <svg viewBox="0 0 160 190" aria-hidden="true"><rect x="58" y="10" width="56" height="160" rx="3" fill="#e4e0d6"/><rect x="48" y="6" width="62" height="166" rx="4" fill="#2c2926" stroke="#5a5048" stroke-width="1.5"/><rect x="48" y="6" width="9" height="166" rx="3" fill="#1e1c1a"/><rect x="104" y="6" width="5" height="166" fill="#1e1c1a"/><rect x="64" y="70" width="32" height="20" rx="2" fill="#e4e0d6"/><path d="M68 77h24M68 83h16" stroke="#6b645b" stroke-width="2"/><path d="M70 172v18" stroke="#ff6a2b" stroke-width="3"/></svg>
+      <span class="script">notebook</span>
+    </a>
+    <a href="#raw">
+      <svg viewBox="0 0 160 190" aria-hidden="true"><defs><clipPath id="cr"><rect x="22" y="40" width="116" height="110"/></clipPath></defs><rect x="10" y="6" width="140" height="178" fill="#1d1b19"/><image href="final4.jpg" x="22" y="40" width="116" height="110" preserveAspectRatio="xMidYMid slice" clip-path="url(#cr)"/><g fill="#e4e0d6" id="h"><rect x="20" y="14" width="10" height="16" rx="1.5"/><rect x="36" y="14" width="10" height="16" rx="1.5"/><rect x="52" y="14" width="10" height="16" rx="1.5"/><rect x="68" y="14" width="10" height="16" rx="1.5"/><rect x="84" y="14" width="10" height="16" rx="1.5"/><rect x="100" y="14" width="10" height="16" rx="1.5"/><rect x="116" y="14" width="10" height="16" rx="1.5"/><rect x="132" y="14" width="8" height="16" rx="1.5"/></g><use href="#h" y="146"/></svg>
+      <span class="script">raw</span>
+    </a>
+  </nav>
+</div><div class="stamp" aria-hidden="true">'26 12 07</div></section>
+
+<!-- SHARED HEADER FOR INNER VIEWS -->
+<style>
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;margin-bottom:28px}
+.top h2{font-size:clamp(56px,8vw,88px);margin:0;margin-right:auto}
+.top a{text-decoration:none;font-size:28px;padding:8px 0}
+.top a:hover,.top a[aria-current]{text-decoration:underline;text-underline-offset:5px}
+.lead{max-width:62ch;margin:0 0 8px}
+</style>
+
+<!-- GALLERY -->
+<style>
+.g{display:grid;gap:clamp(40px,6vw,80px)}
+.piece{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+.mat{background:var(--card);padding:clamp(14px,2.5vw,28px);box-shadow:0 2px 0 var(--line),0 18px 40px -20px rgba(0,0,0,.45);width:min(100%,820px)}
+.mat{width:auto;max-width:100%}
+.mat img{display:block;max-width:100%;max-height:78vh;width:auto;height:auto;margin:0 auto}
+.piece h3{font-size:clamp(36px,4.5vw,48px);margin:18px 0 0;font-weight:700}
+.piece p{margin:4px 0 0;max-width:52ch}
+.piece small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+</style>
+<section class="view" id="gallery"><div class="wrap band">
+  <div class="top"><h2 class="script">gallery</h2><a class="script" href="#home">home</a><a class="script" href="#gallery" aria-current="page">gallery</a><a class="script" href="#notebook">notebook</a><a class="script" href="#raw">raw</a></div>
+  <p class="lead">My five final images, with a little about how I shot each one.</p>
+  <a class="doc" href="https://lightroom.adobe.com/libraries/64b2adc21cc84335a106fdf8e6ae0ffd/albums/f18c7e9541a443d09e66e293aa261ac5/assets" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border:2px solid var(--ink);border-radius:4px;text-decoration:none;font:600 15px Archivo,sans-serif">View the album on Lightroom →</a>
+  <div class="g" id="pieces" style="margin-top:36px"></div>
+</div></section>
+
+<!-- NOTEBOOK -->
+<style>
+.page{background:var(--card);padding:clamp(22px,4vw,48px);box-shadow:0 18px 40px -24px rgba(0,0,0,.4);background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);background-position:0 18px}
+.page h3{font-size:40px;margin:0 0 8px;font-weight:700}
+.page p{margin:0 0 1em;max-width:64ch;line-height:32px}
+.entry{border-top:1px solid var(--line);padding-top:22px;margin-top:22px}
+.entry .d{font-size:30px}
+.nums{display:flex;flex-wrap:wrap;gap:8px 44px;margin:6px 0 18px}
+.nums b{font-size:56px;display:block}
+.doc{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;margin:4px 0 6px;border:2px solid var(--ink);border-radius:4px;text-decoration:none;font:600 15px Archivo,sans-serif;background:var(--card)}
+.doc:hover{background:var(--ink);color:var(--bg)}
+.brain{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin:8px 0 10px}
+.brain img{width:100%;height:auto;display:block;transform:rotate(-1.2deg);box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.brain summary{cursor:pointer;font:600 15px Archivo,sans-serif;min-height:44px;display:flex;align-items:center}
+.brain ol{columns:2;column-gap:24px;margin:6px 0 0;padding-left:30px;font-size:15px;line-height:26px}
+@media(max-width:700px){.brain{grid-template-columns:1fr}.brain ol{columns:1}}
+.entry dl{margin:0;display:grid;gap:4px}
+.entry dt{font:600 14px Archivo,sans-serif;color:var(--mute);line-height:32px}
+.entry dd{margin:0 0 4px;line-height:32px}
+</style>
+<section class="view" id="notebook"><div class="wrap band">
+  <div class="top"><h2 class="script">notebook</h2><a class="script" href="#home">home</a><a class="script" href="#gallery">gallery</a><a class="script" href="#notebook" aria-current="page">notebook</a><a class="script" href="#raw">raw</a></div>
+  <div class="page">
+    <h3 class="script">Artist statement</h3>
+    <p>After Hours is about downtown at night, after the stores close and most people have gone home. I wanted it to feel quiet and a little lonely, so I kept people small or turned them into silhouettes and let the lights tell the story.</p>
+    <p>Everything was shot with the light that was already there: store windows, street lamps and neon signs. I made some of them black and white so the light and shadows stand out more, and I kept the color in the ones where the blue of the Center Center sign was the point.</p>
+    <div class="nums">
+      <div><b class="script">60+</b>frames in the album</div>
+      <div><b class="script">5</b>final images</div>
+    </div>
+    <h3 class="script" style="margin-top:10px">Brainstorming</h3>
+    <p>Before shooting I brainstormed ideas for the project. Here's the full list.</p>
+    <a class="doc" href="brainstorm.pdf" target="_blank" rel="noopener">Open my brainstorming →</a>
+  </div>
+</div></section>
+
+<!-- RAW -->
+<style>
+.sheet{background:#141414;padding:clamp(14px,2.5vw,26px);display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cell{position:relative;aspect-ratio:3/2;background:#2a2a2a;overflow:hidden}
+.cell img{width:100%;height:100%;object-fit:cover;display:block}
+.cell i{position:absolute;left:5px;bottom:3px;font:600 11px Archivo,sans-serif;font-style:normal;color:#e8a48f}
+.album{display:block;position:relative;text-decoration:none;margin-top:24px}
+.album .sheet{opacity:.9}
+.albumtxt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;background:rgba(10,10,10,.55);color:#f4f3ef;padding:20px;transition:background .2s}
+.album:hover .albumtxt{background:rgba(10,10,10,.35)}
+.albumtxt .script{font-size:clamp(40px,6vw,64px)}
+.albumtxt b{font:600 18px Archivo,sans-serif;border-bottom:2px solid #f4f3ef}
+.albumtxt small{font-size:14px;opacity:.8}
+</style>
+<section class="view" id="raw"><div class="wrap band">
+  <div class="top"><h2 class="script">raw</h2><a class="script" href="#home">home</a><a class="script" href="#gallery">gallery</a><a class="script" href="#notebook">notebook</a><a class="script" href="#raw" aria-current="page">raw</a></div>
+  <p class="lead">Every shot from the project, including the ones that didn't make it, unedited.</p>
+  <a class="album" href="https://lightroom.adobe.com/libraries/64b2adc21cc84335a106fdf8e6ae0ffd/albums/f18c7e9541a443d09e66e293aa261ac5/assets" target="_blank" rel="noopener">
+    <div class="sheet" id="sheet" aria-hidden="true"></div>
+    <div class="albumtxt"><span class="script">All Final Project Photos</span><b>Open the Lightroom album →</b><small>lightroom.adobe.com</small></div>
+  </a>
+</div></section>
+
+
+
+<script>
+{
+const photos=[
+  {f:"final1.jpg",t:"Window Shopping",c:"Standing outside J.Crew after it closed. The bright window turns him into a silhouette.",x:"Black and white · subject centered",l:"Available light: store window and street lamps"},
+  {f:"final2.jpg",t:"Passing Through",c:"Someone walking past a store window that looks like it was cut out of the wall.",x:"Frame within a frame · small subject, lots of space",l:"Available light: store window"},
+  {f:"final3.jpg",t:"Overlook",c:"Looking out over the city. The blue sign is the brightest thing in the shot.",x:"Backlit silhouette · rule of thirds",l:"Available light: city lights"},
+  {f:"final4.jpg",t:"Center Center",c:"The neon sign on top of the building, shot past a ledge so the front is blurry.",x:"Blurred foreground · shallow depth of field",l:"Available light: neon sign"},
+  {f:"final5.jpg",t:"Way Down",c:"Someone heading down the stairs in the dark. Black and white made the shadows a lot stronger.",x:"Leading lines · high angle",l:"Available light: night lighting"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+document.getElementById('pieces').innerHTML=photos.map((p,i)=>`<figure class="piece" style="margin:0">
+  <div class="mat"><img src="${esc(p.f)}" alt="${esc(p.t)}" ${i?'loading="lazy"':''}></div>
+  <h3 class="script">${i+1}. ${esc(p.t)}</h3><p>${esc(p.c)}</p><small>${esc(p.x)} · ${esc(p.l)}</small>
+</figure>`).join('');
+
+const sheet=document.getElementById('sheet');
+let h='';for(let j=1;j<=24;j++)h+=`<div class="cell"><img src="final${(j-1)%5+1}.jpg" alt="" loading="lazy" style="filter:grayscale(1) brightness(.6)"><i>${j}</i></div>`;sheet.innerHTML=h;
+
+const views=['home','gallery','notebook','raw'];
+const show=()=>{const h=location.hash.slice(1);const v=views.includes(h)?h:'home';
+  views.forEach(id=>document.getElementById(id).classList.toggle('on',id===v));window.scrollTo(0,0)};
+window.addEventListener('hashchange',show);show();
+
+
+}
+</script>
+</body>
+</html>
